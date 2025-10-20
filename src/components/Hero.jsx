@@ -37,12 +37,14 @@ export default function Hero() {
         </p>
 
         <motion.a
-          href="#work"
-          whileHover={{ scale: 1.05 }}
-          className="mt-10 inline-block bg-white text-neutral-900 px-6 py-3 rounded-md font-medium shadow-lg hover:shadow-cyan-400/30 transition-all duration-300 mx-auto md:mx-0"
-        >
-          View My Work
-        </motion.a>
+  href="#work"
+  whileHover={{ scale: 1.05 }}
+  className="mt-10 inline-block w-auto md:w-[220px] text-center bg-white text-neutral-900 px-6 py-3 rounded-md font-medium shadow-lg hover:shadow-cyan-400/30 transition-all duration-300 mx-auto md:mx-0"
+
+>
+  View My Work
+</motion.a>
+
       </motion.div>
     </section>
   );
